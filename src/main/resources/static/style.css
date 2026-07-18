@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #2563eb;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.cancel-button {
+    background-color: #6b7280;
+}
+
+.edit-button {
+    background-color: #f59e0b;
+}
+
+.delete-button {
+    background-color: #dc2626;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: left;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+
+.info {
+    color: #2563eb;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 700px) {
+    body {
+        padding: 8px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    th,
+    td {
+        min-width: 120px;
+    }
+}
+.student-form {
+    width: 90%;
+    max-width: 550px;
+
+    /* Centers the complete form */
+    margin: 30px auto;
+
+    padding: 30px;
+
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+
+    background-color: white;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    display: grid;
+
+    /* Label width and input remaining width */
+    grid-template-columns: 150px 1fr;
+
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    border: 1px solid #999999;
+    border-radius: 6px;
+}
+
+.student-form button {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 20px;
+    padding: 13px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    color: white;
+    background-color: #2563eb;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.student-form button:hover {
+    background-color: #1d4ed8;
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+<main class="container">
+
+    <h1 class="main-heading">
+        Student Management System
+    </h1>
+
+    <!-- Add and update student form -->
+    <form id="studentForm" class="student-form">
+
+        <!-- Stores student ID while editing -->
+        <input type="hidden" id="studentId">
+
+        <div class="form-group">
+            <label for="studentName">
+                Student Name
+            </label>
+
+            <input
+                type="text"
+                id="studentName"
+                name="studentName"
+                placeholder="Enter student name"
+                autocomplete="name"
+                required
+            >
+        </div>
+        <div class="form-group">
+            <label for="dob">
+                Date of Birth
+            </label>
+
+            <input
+                type="date"
+                id="dob"
+                name="dob"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter email address"
+                autocomplete="email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="studentClass">
+                Class
+            </label>
+
+            <select
+                id="studentClass"
+                name="studentClass"
+                required
+            >
+                <option value="">Select class</option>
+                <option value="1">Class 1</option>
+                <option value="2">Class 2</option>
+                <option value="3">Class 3</option>
+                <option value="4">Class 4</option>
+                <option value="5">Class 5</option>
+                <option value="6">Class 6</option>
+                <option value="7">Class 7</option>
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10">Class 10</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+            </select>
+        </div>
+
+        <div class="form-buttons">
+
+            <button
+                type="submit"
+                id="submitButton"
+            >
+                Add Student
+            </button>
+
+            <button
+                type="button"
+                id="cancelButton"
+                class="cancel-button"
+                hidden
+            >
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+    <p
+        id="message"
+        aria-live="polite"
+    ></p>
+
+    <!-- Search student using student ID -->
+    <section class="search-section">
+
+        <h2>Find Student by ID</h2>
+
+        <form id="searchForm" class="search-form">
+
+            <input
+                  type="text"
+                  id="searchStudentId"
+                  placeholder="Enter student ID"
+                  inputmode="numeric"
+                  pattern="[0-9]*"
+                  autocomplete="off"
+                  required
+
+            >
+
+            <button
+                type="submit"
+                class="search-button"
+            >
+                Search
+            </button>
+
+            <button
+                type="button"
+                id="clearSearchButton"
+                class="clear-button"
+            >
+                Clear
+            </button>
+
+        </form>
+
+        <div
+            id="searchResult"
+            class="search-result"
+            aria-live="polite"
+        ></div>
+
+    </section>
+
+    <!-- Student list -->
+    <h2 class="list-heading">
+        Student List
+    </h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th scope="col">ID</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Date of Birth</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Class</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTableBody">
+
+                <tr>
+                    <td colspan="6">
+                        Loading students...
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
